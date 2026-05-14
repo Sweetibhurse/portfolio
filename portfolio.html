@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Priya Bhurse - Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        padding: 20px;
+    }
+    .container {
+        max-width: 1000px;
+        margin: auto;
+    }
+    .header {
+        text-align: center;
+        color: white;
+        padding: 40px;
+    }
+    .header h1 {
+        font-size: 45px;
+    }
+    .card {
+        background: white;
+        border-radius: 20px;
+        padding: 25px;
+        margin-bottom: 25px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .card h3 {
+        color: #1e3c72;
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+    .card p {
+        color: #666;
+        line-height: 1.5;
+    }
+    .tag {
+        display: inline-block;
+        background: #e0e7ff;
+        color: #1e3c72;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        margin: 5px 5px 0 0;
+    }
+    .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 10px;
+        border: none;
+        margin: 10px 10px 0 0;
+        font-weight: bold;
+        cursor: pointer;
+        text-decoration: none;
+    }
+    .btn-blue {
+        background: #1e3c72;
+        color: white;
+    }
+    .btn-green {
+        background: #28a745;
+        color: white;
+    }
+    .contact {
+        background: white;
+        border-radius: 20px;
+        padding: 30px;
+        text-align: center;
+    }
+    .contact a {
+        color: #1e3c72;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+    .footer {
+        text-align: center;
+        color: white;
+        padding: 30px;
+    }
+    @media (max-width: 768px) {
+        .header h1 { font-size: 28px; }
+        .contact a { display: block; margin: 10px; }
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🚀 Priya Bhurse</h1>
+        <p>Web Developer | Data Analyst</p>
+    </div>
+
+    <!-- Project 1 -->
+    <div class="card">
+        <h3>📊 Leave Management System</h3>
+        <p>Complete HR solution for small businesses. Employees can apply leave, managers can approve/reject. Mobile responsive. Ready to sell.</p>
+        <div>
+            <span class="tag">Next.js</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">React</span>
+            <span class="tag">Bootstrap</span>
+        </div>
+        <div>
+            <a href="https://youtu.be/-mKqQNGKBVo" class="btn btn-blue" target="_blank">Live Demo</a>
+            <a href="#" class="btn btn-green" onclick="showBuy()">Buy - ₹5000</a>
+        </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="card">
+        <h3>🐍 Sales Data Analysis</h3>
+        <p>Analyzed 500K+ sales records using Python. Created interactive dashboards and found key business insights.</p>
+        <div>
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+        </div>
+        <div>
+            <a href="#" class="btn btn-blue" onclick="showProject()">View Project</a>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact">
+        <h3>📧 Let's Connect!</h3>
+        <a href="mailto:priyabhurse22@gmail.com">📧 priyabhurse22@gmail.com</a>
+        <a href="https://wa.me/919165301686">💬 WhatsApp: 9165301686</a>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 Priya Bhurse | Available for freelance work</p>
+    </div>
+</div>
+
+<script>
+function showBuy() {
+    alert("🛒 Buy Leave Management System\n\n💰 Price: ₹5000\n📱 UPI: priyabhurse22@okhdfcbank\n\nPayment ke baad code dunga + setup kar dunga.\n\n💬 WhatsApp: 9165301686");
+}
+function showProject() {
+    alert("📊 Sales Data Analysis Project\n\nContact WhatsApp: 9165301686 for details");
+}
+</script>
+</body>
+</html>
